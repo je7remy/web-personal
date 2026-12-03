@@ -771,6 +771,12 @@
     color: var(--green-3);
     transform: translateX(4px);
 }
+/* Varios enlaces seguidos (p. ej. El Templo de los Ecos): el primero se
+   empuja a la derecha y los demás van pegados a él. */
+.project-link + .project-link { margin-left: var(--sp-4); }
+@media (max-width: 480px) {
+    .project-link + .project-link { margin-left: 0; }
+}
 
 /* ============================================================
    REFERENCIAS-ALUMNOS
