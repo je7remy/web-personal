@@ -62,7 +62,7 @@ web-personal/
 
 ## Secciones
 
-1. **Hero** — Nombre, headline (`Backend Engineer · Infrastructure · La Vega, RD`), typing rotando 4 frases, CTA.
+1. **Hero** — Nombre, headline (`Backend Developer · Infrastructure · La Vega, RD`), typing rotando 4 frases, CTA.
 2. **Sobre mí** — Bio en dos párrafos + bloque `<dl class="about-meta mono">` con datos clave estilo terminal + botones LinkedIn / CV.
 3. **Habilidades** — 4 grupos con label mono: Backend & Data, Infrastructure & DevOps, Frontend, Other.
 4. **Servicios** — 4 tarjetas glass: Desarrollo Backend & APIs, Infraestructura & DevOps, Soporte Técnico Empresarial, Sistemas a Medida.
@@ -92,7 +92,7 @@ Luego abrir `http://localhost:8765`.
 ## Autor
 
 **Jeremy de la Cruz**
-Backend Engineer · Infrastructure · La Vega, República Dominicana
+Backend Developer · Infrastructure · La Vega, República Dominicana
 
 - GitHub: [@je7remy](https://github.com/je7remy)
 - LinkedIn: [Jeremy José de la Cruz Pérez](https://www.linkedin.com/in/jeremy-jos%C3%A9-de-la-cruz-p%C3%A9rez-0a49b9237/)
